@@ -24,7 +24,7 @@ I build ML systems, the evaluation that tells you whether to trust them, and the
 
 ### ⭐ Flagship: ReviewGuard
 
-**[ReviewGuard](https://github.com/RohanMukka/Combining-Transformer-Semantics-and-Reviewer-Behavior-for-Fake-Review-Detection-on-Yelp)**, a fake review detector for Yelp and a paper,
+**[ReviewGuard](https://github.com/RohanMukka/ReviewGuard)**, a fake review detector for Yelp and a paper,
 *The Protocol Gap Is Not a Property of Your Model: Leakage and Information in YelpCHI Fake Review Detection* (with Rithwik Reddy Donthi Reddy).
 
 - Showed that about **87%** of the accuracy collapse under business-disjoint evaluation is withheld label-free information, not leakage
@@ -52,7 +52,7 @@ More: [StreamSense](https://github.com/RohanMukka/StreamSense) · [JAI](https://
 
 ### 📊 Research
 
-- **[ReviewGuard](https://github.com/RohanMukka/Combining-Transformer-Semantics-and-Reviewer-Behavior-for-Fake-Review-Detection-on-Yelp)**: leakage versus information in YelpCHI fake review detection (paper above)
+- **[ReviewGuard](https://github.com/RohanMukka/ReviewGuard)**: leakage versus information in YelpCHI fake review detection (paper above)
 - **Multilingual Polarization Detection**: SemEval 2026 Task 9 across 22 languages (mBERT, LoRA)
 - **[EEG Emotion Recognition](https://github.com/RohanMukka/Multiclass-Emotion-Recognition-from-EEG-Signals)**: dual-branch CNN + Random Forest, ~90% accuracy on GAMEEMO
 - **[Hybrid AI Diagnostics](https://github.com/RohanMukka/A-Robust-Diagnostic-System-Leveraging-Explicit-Domain-Knowledge-and-Learned-Data-Patterns)**: OWL ontology + SWRL rules + ML classifiers for medical inference
